@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коллективы - Чувашская государственная филармония</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/collectives.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+        <header class="header sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo/logo.png" alt="Логотип Чувашской филармонии" height="50">
+                    <span class="brand-text">Чувашская государственная филармония</span>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="afisha.html">Афиша</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="collectives.html">Коллективы</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">О филармонии</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">Новости</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Галерея</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">Контакты</a>
+                        </li>
+                        <li class="nav-item ms-2">
+                            <a class="btn btn-gold" href="afisha.html">
+                                <i class="bi bi-ticket-perforated"></i> Купить билет
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 mb-3">Наши коллективы</h1>
+                    <p class="lead">Творческие коллективы филармонии — гордость чувашской культуры</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collectives-main py-5">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2 g-4" id="collectives-container">
+                <div class="col">
+                    <div class="card collective-card-horizontal h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-6">
+                                <div class="collective-image-container h-100">
+                                    <img src="images/collectives/chamber-orchestra.jpg" class="collective-horizontal-img" alt="Камерный оркестр" onerror="this.src='https://via.placeholder.com/400x250/1C2E3A/FFFFFF?text=Камерный+оркестр'">
+                                    <div class="collective-image-overlay">
+                                        <span class="badge bg-primary">Оркестр</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card-body d-flex flex-column h-100 p-3">
+                                    <h5 class="card-title mb-2">Камерный оркестр</h5>
+                                    <p class="card-text flex-grow-1 mb-3">Профессиональный коллектив, исполняющий классическую музыку от барокко до современности. Основан в 1985 году, 25 музыкантов.</p>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <a href="collective-chamber.html" class="btn btn-sm btn-primary stretched-link">Подробнее</a>
+                                            <small class="text-muted">Основан в 1985</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col">
+                    <div class="card collective-card-horizontal h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-6">
+                                <div class="collective-image-container h-100">
+                                    <img src="images/collectives/siaval-ensemble.jpg" class="collective-horizontal-img" alt="Ансамбль Сявал" onerror="this.src='https://via.placeholder.com/400x250/1C2E3A/FFFFFF?text=Ансамбль+Сявал'">
+                                    <div class="collective-image-overlay">
+                                        <span class="badge bg-warning text-dark">Ансамбль</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card-body d-flex flex-column h-100 p-3">
+                                    <h5 class="card-title mb-2">Фольклорно-эстрадный ансамбль «Сявал»</h5>
+                                    <p class="card-text flex-grow-1 mb-3">Коллектив, сочетающий народные традиции чувашской музыки с современными эстрадными аранжировками. Основан в 1992 году.</p>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <a href="collective-siaval.html" class="btn btn-sm btn-primary stretched-link">Подробнее</a>
+                                            <small class="text-muted">Основан в 1992</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col">
+                    <div class="card collective-card-horizontal h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-6">
+                                <div class="collective-image-container h-100">
+                                    <img src="images/collectives/sespel-ensemble.jpg" class="collective-horizontal-img" alt="Ансамбль Сеспель" onerror="this.src='https://via.placeholder.com/400x250/1C2E3A/FFFFFF?text=Ансамбль+Сеспель'">
+                                    <div class="collective-image-overlay">
+                                        <span class="badge bg-warning text-dark">Ансамбль</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card-body d-flex flex-column h-100 p-3">
+                                    <h5 class="card-title mb-2">Эстрадный ансамбль «Сеспель»</h5>
+                                    <p class="card-text flex-grow-1 mb-3">Популярный эстрадный коллектив, названный в честь классика чувашской литературы Михаила Сеспеля. Основан в 1978 году.</p>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <a href="collective-sespel.html" class="btn btn-sm btn-primary stretched-link">Подробнее</a>
+                                            <small class="text-muted">Основан в 1978</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col">
+                    <div class="card collective-card-horizontal h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-6">
+                                <div class="collective-image-container h-100">
+                                    <img src="images/collectives/nota-g.png" class="collective-horizontal-img" alt="Танцевальная компания Nota G" onerror="this.src='https://via.placeholder.com/400x250/1C2E3A/FFFFFF?text=Танцевальная+компания+Nota+G'">
+                                    <div class="collective-image-overlay">
+                                        <span class="badge bg-info">Танцевальная компания</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card-body d-flex flex-column h-100 p-3">
+                                    <h5 class="card-title mb-2">Танцевальная компания Nota G</h5>
+                                    <p class="card-text flex-grow-1 mb-3">Современная хореография, синтез классического танца и акробатики. Молодой перспективный коллектив.</p>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <a href="collective-nota-g.html" class="btn btn-sm btn-primary stretched-link">Подробнее</a>
+                                            <small class="text-muted">Основана в 1998</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card collective-card-horizontal h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-6">
+                                <div class="collective-image-container h-100">
+                                    <img src="images/collectives/lectory.jpg.webp" class="collective-horizontal-img" alt="Музыкальный лекторий" onerror="this.src='https://via.placeholder.com/400x250/1C2E3A/FFFFFF?text=Музыкальный+лекторий'">
+                                    <div class="collective-image-overlay">
+                                        <span class="badge bg-secondary">Просветительский проект</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card-body d-flex flex-column h-100 p-3">
+                                    <h5 class="card-title mb-2">Музыкальный лекторий</h5>
+                                    <p class="card-text flex-grow-1 mb-3">Познавательные программы о музыке для детей и взрослых. Интерактивные лекции-концерты.</p>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <a href="collective-lectory.html" class="btn btn-sm btn-primary stretched-link">Подробнее</a>
+                                            <small class="text-muted">Действует с 1970</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card collective-card-horizontal h-100">
+                        <div class="row g-0 h-100">
+                            <div class="col-md-6">
+                                <div class="collective-image-container h-100">
+                                    <img src="images/collectives/dunyasha-detail.jpg" class="collective-horizontal-img" alt="Фолк-группа Дуняша Style" onerror="this.src='https://via.placeholder.com/400x250/1C2E3A/FFFFFF?text=Фолк-группа+Дуняша+Style'">
+                                    <div class="collective-image-overlay">
+                                        <span class="badge bg-success">Фолк-группа</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="card-body d-flex flex-column h-100 p-3">
+                                    <h5 class="card-title mb-2">Фолк-группа "Дуняша Style"</h5>
+                                    <p class="card-text flex-grow-1 mb-3">Яркое современное прочтение народных мотивов. Энергичные аранжировки и сценические образы.</p>
+                                    <div class="mt-auto">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <a href="collective-dunyasha.html" class="btn btn-sm btn-primary stretched-link">Подробнее</a>
+                                            <small class="text-muted">Основана в 2013</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-5 pt-5">
+                <div class="col-12 text-center mb-4">
+                    <h2 class="section-title mb-3">Наши коллективы в цифрах</h2>
+                    <p class="text-muted mb-4">Творческие достижения наших коллективов</p>
+                </div>
+                
+                <div class="col-md-3 col-6 text-center mb-4">
+                    <div class="stat-number display-4 text-primary mb-2">6</div>
+                    <div class="stat-label">творческих коллективов</div>
+                </div>
+                
+                <div class="col-md-3 col-6 text-center mb-4">
+                    <div class="stat-number display-4 text-primary mb-2">242</div>
+                    <div class="stat-label">музыканта и артиста</div>
+                </div>
+                
+                <div class="col-md-3 col-6 text-center mb-4">
+                    <div class="stat-number display-4 text-primary mb-2">73</div>
+                    <div class="stat-label">года самому старому коллективу</div>
+                </div>
+                
+                <div class="col-md-3 col-6 text-center mb-4">
+                    <div class="stat-number display-4 text-primary mb-2">120+</div>
+                    <div class="stat-label">концертов в год</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Чувашская государственная филармония</h5>
+                    <p>Ведущее учреждение культуры Чувашской Республики, сохраняющее и развивающее музыкальное искусство.</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Контакты</h5>
+                    <p><i class="bi bi-geo-alt me-2"></i> 428032, г.Чебоксары, Президентский бульвар, д.9</p>
+                    <p><i class="bi bi-telephone me-2"></i> +7 8352 52-00-03</p>
+                    <p><i class="bi bi-envelope me-2"></i> filarmony@rchuv.ru</p>
+                    <p><i class="bi bi-clock me-2"></i> Касса: 12:00 - 19:00 ежедневно</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Быстрые ссылки</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 footer-link">Главная</a></li>
+                        <li><a href="afisha.html" class="text-white-50 footer-link">Афиша</a></li>
+                        <li><a href="collectives.html" class="text-white-50 footer-link">Коллективы</a></li>
+                        <li><a href="about.html" class="text-white-50 footer-link">О филармонии</a></li>
+                        <li><a href="news.html" class="text-white-50 footer-link">Новости</a></li>
+                        <li><a href="contacts.html" class="text-white-50 footer-link">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="mt-4 mb-4">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 Чувашская государственная филармония. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="js/collectives.js"></script>
+</body>
+</html>

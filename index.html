@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чувашская государственная филармония</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+        <header class="header sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo/logo.png" alt="Логотип Чувашской филармонии" height="50">
+                    <span class="brand-text">Чувашская государственная филармония</span>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="afisha.html">Афиша</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="collectives.html">Коллективы</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">О филармонии</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">Новости</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Галерея</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">Контакты</a>
+                        </li>
+                        <li class="nav-item ms-2">
+                            <a class="btn btn-gold" href="afisha.html">
+                                <i class="bi bi-ticket-perforated"></i> Купить билет
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="hero-section">
+        <div class="hero-image">
+            <div class="hero-overlay">
+                <div class="container text-center">
+                    <h1 class="text-main">Музыка, которая вдохновляет</h1>
+                    <p class="lead mb-5">Прикоснитесь к миру классической музыки, народного творчества и современных музыкальных направлений</p>
+                    <a href="afisha.html" class="btn bat btn-lg " style="background-color: goldenrod; color: black;">Смотреть афишу</a>
+                </div> 
+            </div>
+        </div>
+    </section>
+
+    <section class="upcoming-events py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Ближайшие события</h2>
+                    <p class="section-subtitle">Не пропустите самые яркие концерты этого сезона</p>
+                </div>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="events-container">
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="afisha.html" class="btn btn-outline-primary btn-lg">Вся афиша</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collectives-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Наши коллективы</h2>
+                    <p class="section-subtitle">Творческие коллективы филармонии — гордость чувашской культуры</p>
+                </div>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card collective-card h-100">
+                        <img src="images/collectives/chamber-orchestra.jpg" class="card-img-top" alt="Камерный оркестр" onerror="this.src='https://via.placeholder.com/300x200/1C2E3A/FFFFFF?text=Камерный+оркестр'">
+                        <div class="card-body">
+                            <h5 class="card-title">Камерный оркестр</h5>
+                            <p class="card-text">Профессиональный коллектив, исполняющий классическую музыку от барокко до современности. Основан в 1985 году, 25 музыкантов.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="collective-chamber.html" class="btn btn-sm btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col">
+                    <div class="card collective-card h-100">
+                        <img src="images/collectives/siaval-ensemble.jpg" class="card-img-top" alt="Ансамбль Сявал" onerror="this.src='https://via.placeholder.com/300x200/1C2E3A/FFFFFF?text=Ансамбль+Сявал'">
+                        <div class="card-body">
+                            <h5 class="card-title">Фольклорно-эстрадный ансамбль «Сявал»</h5>
+                            <p class="card-text">Коллектив, сочетающий народные традиции чувашской музыки с современными эстрадными аранжировками. Основан в 1992 году.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="collective-siaval.html" class="btn btn-sm btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col">
+                    <div class="card collective-card h-100">
+                        <img src="images/collectives/sespel-ensemble.jpg" class="card-img-top" alt="Ансамбль Сеспель" onerror="this.src='https://via.placeholder.com/300x200/1C2E3A/FFFFFF?text=Ансамбль+Сеспель'">
+                        <div class="card-body">
+                            <h5 class="card-title">Эстрадный ансамбль «Сеспель»</h5>
+                            <p class="card-text">Популярный эстрадный коллектив, названный в честь классика чувашской литературы Михаила Сеспеля. Основан в 1978 году.</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="collective-sespel.html" class="btn btn-sm btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12 text-center">
+                    <a href="collectives.html" class="btn btn-outline-primary btn-lg">
+                        Все коллективы <i class="bi bi-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Последние новости</h2>
+                    <p class="section-subtitle">Самые актуальные события из жизни филармонии</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card news-card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Событие</span>
+                            <h5 class="card-title">В Чувашской филармонии прошел Единый информационный день</h5>
+                            <p class="card-text">Коллектив обсудил актуальные изменения в законодательстве, программу долгосрочных сбережений и вопросы оказания государственных услуг.</p>
+                            <p class="card-text"><small class="text-muted">19 ноября 2025</small></p>
+                            <a href="news-item.html?news=info-day" class="btn btn-sm btn-outline-primary">Читать далее</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card news-card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-success mb-2">Юбилей</span>
+                            <h5 class="card-title">Серебряный юбилей: Симфоническому оркестру — 25 лет!</h5>
+                            <p class="card-text">В 2025 году главный оркестр филармонии празднует четверть века служения высокому искусству.</p>
+                            <p class="card-text"><small class="text-muted">Ноябрь 2025</small></p>
+                            <a href="news-item.html?news=orchestra-25" class="btn btn-sm btn-outline-primary">Читать далее</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <div class="card news-card h-100">
+                        <div class="card-body">
+                            <span class="badge bg-info mb-2">Анонс</span>
+                            <h5 class="card-title">«Симфо-Экспресс "Волга-Волга"» сделает остановку в Чебоксарах</h5>
+                            <p class="card-text">Уникальное симфоническое шоу, объединяющее знаменитую музыку из советского и российского кино.</p>
+                            <p class="card-text"><small class="text-muted">Октябрь 2025</small></p>
+                            <a href="news-item.html?news=volga-volga" class="btn btn-sm btn-outline-primary">Читать далее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-3">
+                <div class="col-12 text-center">
+                    <a href="news.html" class="btn btn-primary">
+                        <i class="bi bi-newspaper me-2"></i>Все новости
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="eventModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">Детали мероприятия</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+                </div>
+                <div class="modal-body" id="modalBody">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+                    <button type="button" class="btn btn-primary" id="modalBuyTicketBtn">Купить билет</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Чувашская государственная филармония</h5>
+                    <p>Ведущее учреждение культуры Чувашской Республики, сохраняющее и развивающее музыкальное искусство.</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Контакты</h5>
+                    <p><i class="bi bi-geo-alt me-2"></i> 428032, г.Чебоксары, Президентский бульвар, д.9</p>
+                    <p><i class="bi bi-telephone me-2"></i> +7 8352 52-00-03</p>
+                    <p><i class="bi bi-envelope me-2"></i> filarmony@rchuv.ru</p>
+                    <p><i class="bi bi-clock me-2"></i> Касса: 12:00 - 19:00 ежедневно</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Быстрые ссылки</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 footer-link">Главная</a></li>
+                        <li><a href="afisha.html" class="text-white-50 footer-link">Афиша</a></li>
+                        <li><a href="collectives.html" class="text-white-50 footer-link">Коллективы</a></li>
+                        <li><a href="about.html" class="text-white-50 footer-link">О филармонии</a></li>
+                        <li><a href="news.html" class="text-white-50 footer-link">Новости</a></li>
+                        <li><a href="contacts.html" class="text-white-50 footer-link">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="mt-4 mb-4">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 Чувашская государственная филармония. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Афиша - Чувашская государственная филармония</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+</head>
+<body>
+        <header class="header sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo/logo.png" alt="Логотип Чувашской филармонии" height="50">
+                    <span class="brand-text">Чувашская государственная филармония</span>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarMain">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="afisha.html">Афиша</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="collectives.html">Коллективы</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">О филармонии</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="news.html">Новости</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="gallery.html">Галерея</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacts.html">Контакты</a>
+                        </li>
+                        <li class="nav-item ms-2">
+                            <a class="btn btn-gold" href="afisha.html">
+                                <i class="bi bi-ticket-perforated"></i> Купить билет
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-header py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 mb-3">Афиша мероприятий</h1>
+                    <p class="lead">Концерты, спектакли и музыкальные вечера на любой вкус</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="filters-section py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-md-4 mb-3 mb-md-0">
+                                    <h5 class="mb-3">Фильтровать события:</h5>
+                                    <div class="filter-buttons">
+                                        <button class="btn btn-sm btn-outline-primary me-2 mb-2 active" data-filter="all">Все</button>
+                                        <button class="btn btn-sm btn-outline-primary me-2 mb-2" data-filter="classic">Классика</button>
+                                        <button class="btn btn-sm btn-outline-primary me-2 mb-2" data-filter="folk">Фолк</button>
+                                        <button class="btn btn-sm btn-outline-primary me-2 mb-2" data-filter="jazz">Джаз</button>
+                                        <button class="btn btn-sm btn-outline-primary me-2 mb-2" data-filter="children">Детские</button>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-4 mb-3 mb-md-0">
+                                    <label for="monthFilter" class="form-label">Месяц:</label>
+                                    <select class="form-select" id="monthFilter">
+                                        <option value="all">Все месяцы</option>
+                                        <option value="december">Декабрь 2025</option>
+                                        <option value="january">Январь 2026</option>
+                                        <option value="february">Февраль 2026</option>
+                                        <option value="march">Март 2026</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-md-4">
+                                    <label for="searchEvent" class="form-label">Поиск:</label>
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" id="searchEvent" placeholder="Название концерта...">
+                                        <button class="btn btn-primary" type="button" id="searchButton">
+                                            <i class="bi bi-search"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="events-calendar py-5">
+        <div class="container">
+            <div class="month-section mb-5">
+                <h2 class="mb-4 text-primary">Декабрь 2025</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 events-list" data-month="december">
+                </div>
+            </div>
+            
+            <div class="month-section mb-5">
+                <h2 class="mb-4 text-primary">Январь 2026</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 events-list" data-month="january">
+                </div>
+            </div>
+            
+            <div class="month-section mb-5">
+                <h2 class="mb-4 text-primary">Февраль 2026</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 events-list" data-month="february">
+                </div>
+            </div>
+            
+            <div class="month-section mb-5">
+                <h2 class="mb-4 text-primary">Март 2026</h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 events-list" data-month="march">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="ticketModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Покупка билетов</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Чувашская государственная филармония</h5>
+                    <p>Ведущее учреждение культуры Чувашской Республики, сохраняющее и развивающее музыкальное искусство.</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Контакты</h5>
+                    <p><i class="bi bi-geo-alt me-2"></i> 428032, г.Чебоксары, Президентский бульвар, д.9</p>
+                    <p><i class="bi bi-telephone me-2"></i> +7 8352 52-00-03</p>
+                    <p><i class="bi bi-envelope me-2"></i> filarmony@rchuv.ru</p>
+                    <p><i class="bi bi-clock me-2"></i> Касса: 12:00 - 19:00 ежедневно</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5 class="mb-4">Быстрые ссылки</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50 footer-link">Главная</a></li>
+                        <li><a href="afisha.html" class="text-white-50 footer-link">Афиша</a></li>
+                        <li><a href="collectives.html" class="text-white-50 footer-link">Коллективы</a></li>
+                        <li><a href="about.html" class="text-white-50 footer-link">О филармонии</a></li>
+                        <li><a href="news.html" class="text-white-50 footer-link">Новости</a></li>
+                        <li><a href="contacts.html" class="text-white-50 footer-link">Контакты</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="mt-4 mb-4">
+            
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2025 Чувашская государственная филармония. Все права защищены.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="js/afisha.js"></script>
+</body>
+</html>
